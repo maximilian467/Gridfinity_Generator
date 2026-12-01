@@ -22,7 +22,7 @@
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
     "react-konva": "^19.3.0",
-    "react-router": "^8.4.0",
+    "react-router": "^8.5.1",
     "tailwindcss": "^4.3.3",
     "three": "^0.186.1",
     "zustand": "^5.0.15"
